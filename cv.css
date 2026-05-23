@@ -1,0 +1,137 @@
+/* ── Reset & base ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Charter', 'Georgia', serif;
+  font-size: 10pt;
+  color: #000;
+  background: #fff;
+  max-width: 820px;
+  margin: 2cm auto;
+  padding: 0 2cm;
+  line-height: 1.45;
+}
+
+/* ── Header ── */
+.cv-header {
+  text-align: center;
+  margin-bottom: 0.6em;
+}
+
+.cv-header h1 {
+  font-size: 25pt;
+  font-weight: bold;
+  letter-spacing: 0.01em;
+  margin-bottom: 0.3em;
+}
+
+.cv-contact {
+  font-size: 9.5pt;
+  color: #000;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.2em 0;
+}
+
+.cv-contact a {
+  color: #000;
+  text-decoration: none;
+}
+
+.cv-contact a:hover {
+  text-decoration: underline;
+}
+
+.sep {
+  margin: 0 0.4em;
+  color: #555;
+}
+
+/* ── Sections ── */
+section {
+  margin-top: 0.5em;
+}
+
+section h2 {
+  font-size: 11pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border-bottom: 1px solid #000;
+  padding-bottom: 2px;
+  margin-bottom: 0.5em;
+  margin-top: 0.6em;
+}
+
+/* ── Entry rows ── */
+.entry {
+  margin-bottom: 0.5em;
+}
+
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1em;
+}
+
+.entry-title {
+  font-size: 10pt;
+}
+
+.entry-date {
+  font-size: 9.5pt;
+  white-space: nowrap;
+  color: #000;
+  flex-shrink: 0;
+}
+
+/* ── Bullet lists ── */
+ul {
+  margin-top: 0.3em;
+  padding-left: 1.2em;
+  list-style-type: disc;
+}
+
+li {
+  margin-bottom: 0.25em;
+  font-size: 9.5pt;
+  line-height: 1.5;
+}
+
+/* ── Skills ── */
+.skills-block p {
+  font-size: 9.5pt;
+  margin-bottom: 0.3em;
+}
+
+/* ── Certifications ── */
+.cert-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.1em 2em;
+  padding-left: 1.2em;
+}
+
+/* ── Print ── */
+@media print {
+  body {
+    margin: 2cm auto;
+    padding: 0 2cm;
+  }
+
+  a {
+    color: #000;
+    text-decoration: none;
+  }
+
+  section {
+    page-break-inside: avoid;
+  }
+}
